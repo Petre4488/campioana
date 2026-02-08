@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  /* Culori Custom */
+  --color-court-floor: #e67e22;
+  --color-court-lines: #ffffff;
+  --color-mara-blue: #2980b9;
+  --color-enemy-red: #c0392b;
+  --color-victory-gold: #f1c40f;
+  
+  /* Font */
+  --font-pixel: var(--font-pixel);
+
+  /* Animatii */
+  --animate-float: float 3s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+}
+
+body {
+  background-color: var(--color-court-floor);
+  overflow: hidden; /* Fără scroll pe pagina principală */
+}
+
+.pixelated {
+  image-rendering: pixelated; /* Pentru Chrome/sit-uri moderne */
+  image-rendering: -moz-crisp-edges; /* Pentru Firefox */
+  image-rendering: crisp-edges;
+}
