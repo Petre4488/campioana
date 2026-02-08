@@ -287,7 +287,7 @@ export default function Home() {
           <div className="w-full h-full flex flex-col items-center justify-center relative bg-pink-500 z-40">
               {/* Confetti Animation here via CSS/JS */}
               <h1 className="font-pixel text-3xl md:text-5xl text-white text-center mb-10 drop-shadow-md p-4 animate-float">
-                  MVP-ul Inimii Mele! 🏆<br/>
+                  Campioana meaaa!!! 🏆<br/>
                   <span className="text-yellow-300 text-2xl md:text-4xl mt-4 block">WILL YOU BE MY VALENTINE?</span>
               </h1>
               
